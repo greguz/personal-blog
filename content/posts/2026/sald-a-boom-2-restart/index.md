@@ -1,7 +1,7 @@
 +++
 date = "2026-12-08"
 title = "Sald-A-Boom #2 (restart)"
-tags = ["music", "raspberry", "pi", "pico", "electronics", "c"]
+tags = ["sald-a-boom", "music", "raspberry", "pi", "pico", "electronics", "c"]
 +++
 
 I felt confident that knowing a bit of electronics and also being a decent coder would've let me create a simple musical toy easily enough.
@@ -10,7 +10,7 @@ Oh boy. Being naive is bad enough already, but being a naive programmer is the w
 
 ## Mom? I need that toy!
 
-I'm the lead guitarist of a somewhat uncenventional [Metallica cover band](https://www.saldatura.band/). Being a programmer also meant being the tech guy. _There's no choice..._
+I'm the lead guitarist of a somewhat unconventional [Metallica cover band](https://www.saldatura.band/). Being a programmer also meant being the tech guy. _There's no choice..._
 
 More often than not, I found myself dreaming of having a super-customized silliness-filled piece of hardware to use on our live shows. The main goal is always having fun!
 

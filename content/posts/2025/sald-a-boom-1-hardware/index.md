@@ -4,15 +4,17 @@ title = "Sald-A-Boom #1: Hardware"
 tags = ["sald-a-boom", "music", "arduino", "electronics", "c++"]
 +++
 
+> **BIG FAT WARNING:** the content of this post is outdated, naive, and pretty much useless. You should start from [Sald-A-Boom #2: Project Restart]({{< relref "/posts/2026/sald-a-boom-2-restart/" >}}) instead.
+
+---
+
 I'm gonna be honest.
 
 I saw (a long time ago) the legendary [Jack Black's performance at Jimmy Fallon](https://www.youtube.com/watch?v=cLmCJKT5ssw), and immediatly I thought: "_I need to build one of those Sax-A-Boom_".
 
 > Me from the future: GitHib project [here](https://github.com/greguz/sald-a-boom).
 
----
-
-### The skeleton
+## The skeleton
 
 First things first: it's a saxophone. After this revelation, the next steps were:
 
@@ -25,7 +27,7 @@ I ended up buying the _Bontempi Baby Saxophone_.
 
 {{< img "bontempi_baby_saxophone.jpg" "Bontempi Baby Saxophone" >}}
 
-### The brain
+## The brain
 
 I need a place to store those Jacky-Blacky sounds. I suppose microSD cards should be sufficient for the task. Also, I may need to output the sound somewhere (possibly). My grandpa's name was Arduino, and I'm currently in Italy. You get the gist.
 
@@ -38,7 +40,7 @@ The problem: which Arduino board? I was happy to discover the existence of the [
 - Enough power to handle audio files? Check.
 - Low power consumption? Check.
 
-### The heart
+## The heart
 
 Boring musicians might say that what makes a saxophone a saxophone is how it sounds. True musicians know for sure that the secret to a wonderful musical performance lies in _who_ plays the instrument, _not_ in the instrument itself! And that was the longest way ever to say "The stock 2W cardboard speaker is more than enough".
 
@@ -46,7 +48,7 @@ Searching The Internet™ for inspiration, I found the [ArduinoSound](https://do
 
 Now we're talking!
 
-### The [mouth](https://www.youtube.com/shorts/Oly8f4h5C78)
+## The [mouth](https://www.youtube.com/shorts/Oly8f4h5C78)
 
 Not knowing that the original Sax-A-Boom doesn't have any kind of "blowing detection" feature, I was already prepared to integrate some sort of blow-detection mechanism to create a more realistic digital saxophone.
 
@@ -60,7 +62,7 @@ A quick "_Arduino electret mic_" search revealed the existence of the `MAX4466` 
 
 Move on.
 
-### The nipples
+## The nipples
 
 Having gambled with Lady Luck on how the saxophone would be built, I quickly discovered that the button rails had 8 buttons and 6 pins. Before this experience, I wasn't aware of the mystical multiplexing method used to create a button matrix.
 
@@ -76,13 +78,13 @@ Pins marked as `OUT_COL_M` are output pins, driven sequentially from `HIGH` (dis
 
 Resistors are a useless addition, but I use them because I have trust issues when dealing with currents.
 
-### The pinky
+## The pinky
 
 Add the official _MKR Proto Shield_ as the distribution board, a _10 kOhm potentiometer_ as the volume pot, and a generic _700mAh single-cell Li-Po_.
 
 To the laboratory!
 
-### Prototype
+## Prototype
 
 > One eternity later... _(cue SpongeBob narrator voice)_
 
@@ -96,6 +98,6 @@ Rise and shine, my beast. Rise, and shine!
 
 | # | Post | Date |
 |---|------|------|
-| 1 | [Sald-A-Boom #1: Hardware]({{< relref "/posts/2025/sald-a-boom-1-hardware/" >}}) | 2025-09-06 |
+| 1 | [Sald-A-Boom #1: Hardware]({{< relref "/posts/2025/sald-a-boom-1-hardware/" >}}) (you are here) | 2025-09-06 |
 | 2 | [Sald-A-Boom #2: Project Restart]({{< relref "/posts/2026/sald-a-boom-2-restart/" >}}) | 2026-12-08 |
 | 3 | [Sald-A-Boom #3: Raspberry Pi Pico]({{< relref "/posts/2026/sald-a-boom-3-pico/" >}}) | 2026-12-13 |

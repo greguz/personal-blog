@@ -1,7 +1,7 @@
 +++
 date = "2026-12-08"
-title = "Sald-A-Boom #2 (restart)"
-tags = ["sald-a-boom", "music", "raspberry", "pi", "pico", "electronics", "c"]
+title = "Sald-A-Boom #2: Project Restart"
+tags = ["sald-a-boom", "music", "raspberry", "pi", "pico", "electronics"]
 +++
 
 I felt confident that knowing a bit of electronics and also being a decent coder would've let me create a simple musical toy easily enough.
@@ -83,3 +83,13 @@ Almost a full year later, here we are! (yay me)
 I swear that I'm going to add multiple posts in the near future, documenting all interesting aspects I find interesting enough to be talked about.
 
 Giacomo, _out!_
+
+---
+
+## Sald-A-Boom series
+
+| # | Post | Date |
+|---|------|------|
+| 1 | [Sald-A-Boom #1: Hardware]({{< relref "/posts/2025/sald-a-boom-1-hardware/" >}}) | 2025-09-06 |
+| 2 | [Sald-A-Boom #2: Project Restart]({{< relref "/posts/2026/sald-a-boom-2-restart/" >}}) | 2026-12-08 |
+| 3 | [Sald-A-Boom #3: Raspberry Pi Pico]({{< relref "/posts/2026/sald-a-boom-3-pico/" >}}) | 2026-12-13 |

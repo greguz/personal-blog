@@ -1,5 +1,5 @@
 baseURL = "https://blog.greguz.me/"
-languageCode = "en-us"
+locale = "en-US"
 title = "gblog"
 copyright = "Giacomo Gregoletto"
 enableRobotsTXT = true
